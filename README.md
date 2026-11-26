@@ -5,7 +5,7 @@
 <a href="https://musicnest.me"><img src="https://img.shields.io/badge/APP-MUSICNEST.ME-e0483e?style=flat-square&labelColor=140d0d" alt="MusicNest" /></a>
 <a href="https://dev-stack12692.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-GITHUB.IO-e0483e?style=flat-square&labelColor=140d0d" alt="Portfolio" /></a>
 <a href="https://www.instagram.com/dev_stack12692"><img src="https://img.shields.io/badge/INSTAGRAM-DEV__STACK12692-e0483e?style=flat-square&labelColor=140d0d" alt="Instagram" /></a>
-<a href="https://github.com/dev-stack12692/MusicNest/releases"><img src="https://img.shields.io/badge/LATEST-MUSICNEST%20V1.3.2-e0483e?style=flat-square&labelColor=140d0d" alt="Latest release" /></a>
+<a href="https://github.com/dev-stack12692/MusicNest/releases"><img src="https://img.shields.io/badge/LATEST-MUSICNEST%20V1.3.3-e0483e?style=flat-square&labelColor=140d0d" alt="Latest release" /></a>
 <img src="https://komarev.com/ghpvc/?username=dev-stack12692&style=flat-square&color=e0483e&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
@@ -41,7 +41,7 @@ I build things end to end and ship them myself - apps, bots, and the sites that 
 ### MusicNest
 *Free, ad-free music streaming - no subscription, ever.*
 `KARAOKE LYRICS ▸ LISTEN TOGETHER ▸ BUILT-IN EQUALIZER ▸ PODCASTS ▸ SPOTIFY IMPORT`
-`v1.3.2` `free` `0 ads` `musicnest.me` · releases on GitHub, source private · [repo](https://github.com/dev-stack12692/MusicNest) · [site](https://musicnest.me)
+`v1.3.3` `free` `0 ads` `musicnest.me` · releases on GitHub, source private · [repo](https://github.com/dev-stack12692/MusicNest) · [site](https://musicnest.me)
 
 **`02 · WEB AUDIO · BROWSER · 2025`**
 ### Vocal Polish
