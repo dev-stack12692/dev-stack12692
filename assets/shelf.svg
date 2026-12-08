@@ -10,7 +10,7 @@
     <animate attributeName="opacity" values="0.34;0.22;0.34" dur="8s" repeatCount="indefinite"/>
   </circle>
   <g font-family="Georgia, serif" font-size="52" fill="#e0483e" text-anchor="middle">
-    <text x="205" y="105">5★</text>
+    <text x="205" y="105">7★</text>
     <text x="500" y="105">11</text>
     <text x="700" y="105">v1.3.2</text>
     <text x="995" y="105">24</text>
